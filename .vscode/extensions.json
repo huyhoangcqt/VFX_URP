@@ -3,6 +3,7 @@
         "formulahendry.code-runner",
         "kleber-swf.unity-code-snippets",
         "tobiah.unity-tools",
-        "unity.unity-debug"
+        "unity.unity-debug",
+        "visualstudiotoolsforunity.vstuc"
     ]
 }
